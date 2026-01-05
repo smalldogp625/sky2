@@ -1,0 +1,9 @@
+**/target/
+.idea
+*.iml
+*.class
+*Test.java
+# 本地配置文件（包含密钥）
+sky-server/src/main/resources/application-dev.yml
+
+**/test/
